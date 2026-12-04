@@ -14,5 +14,6 @@ I build browser utilities and AI tools for creative projects. The products below
 | [MakeItRap](https://makeitrap.com/) | Make a short personalized rap video using a photo, a name and a template. | Video creation uses paid credits. Review the generated result and use images you have permission to share. |
 | [Streakdle](https://streakdle.com/) | Play a free rare-answer browser game: seven prompts, 25 seconds per prompt and unlimited rounds. | No account or download required. This is an independent build, not affiliated with the original Krillion game; rarity scores use players on this site. |
 | [Friend Advent Calendar](https://friendadventcalendar.app/) | Let friends choose a date and leave a short letter in a shared Christmas countdown. | Free to use in a browser. Share the invitation with friends and keep the separate owner link for reading letters on another device. |
+| [Zombie Arcade Online](https://playdezombifier.com/) | Find the browser version of CurbHorde and a guide to its unlocks. | I maintain the guide and embed page. The game loads from its own host. |
 
 These links lead to the products themselves. This is my creator portfolio, not an independent review or recommendation site.
